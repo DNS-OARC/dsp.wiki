@@ -1,6 +1,6 @@
 This setup guide will instruct you on how to setup the DNS Statistics Collector (DSC) and Presenter (DSP) on either a Debian or Ubuntu distribution as a All-in-One solution meaning it will run the Collector and Presenter on the same host and only collect and present DNS statistics for that host.
 
-If you are looking for a multi-node setup please read [[Multi Node Setup Guide]].
+If you are looking for a multi node setup please read [[Multi Node Setup Guide]].
 
 # Install Software
 
