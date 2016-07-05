@@ -1,5 +1,7 @@
 This setup guide will instruct you on how to setup the DNS Statistics Collector (DSC) on multiple collector nodes and the DNS Statistics Presenter (DSP) on a central server to generate graphs for all the nodes. The instructions works on either a Debian or Ubuntu distribution.
 
+If you are looking for a single node setup please read [[All in One Setup Guide]].
+
 # Collector Node
 
 The collector node runs DSC to collect DNS statistics that is written down into XML data files. These files are then sent to the central server for graphing.
