@@ -11,7 +11,7 @@ Install the required DSC software, see [Packages](https://dev.dns-oarc.net/packa
 ```sh
 DISTRIBUTION=`lsb_release -sc` # or set to your distribution of Debian
 wget -O - https://pkg.dns-oarc.net/dns-oarc.distribution.key.gpg | sudo apt-key add -
-echo "deb http://pkg.dns-oarc.net/deb-pr $DISTRIBUTION main" | sudo tee /etc/apt/sources.list.d/dns-oarc-pr.list
+echo "deb http://pkg.dns-oarc.net/debian $DISTRIBUTION main" | sudo tee /etc/apt/sources.list.d/dns-oarc.list
 sudo apt-get update
 sudo apt-get install dsc dsp
 ```
@@ -19,7 +19,7 @@ sudo apt-get install dsc dsp
 ## Ubuntu
 
 ```sh
-sudo add-apt-repository ppa:dns-oarc/dsc-pr
+sudo add-apt-repository ppa:dns-oarc/dsc
 sudo apt-get update
 sudo apt-get install dsc dsp
 ```
